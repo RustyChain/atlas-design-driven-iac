@@ -1,0 +1,42 @@
+[
+  {
+    "ParameterKey": "Project",
+    "ParameterValue": "Atlas"
+  },
+  {
+    "ParameterKey": "Environment",
+    "ParameterValue": "Dev"
+  },
+  {
+    "ParameterKey": "Stage",
+    "ParameterValue": "Local"
+  },
+  {
+    "ParameterKey": "Owner",
+    "ParameterValue": "Atlas"
+  },
+  {
+    "ParameterKey": "VpcCidr",
+    "ParameterValue": "10.20.0.0/16"
+  },
+  {
+    "ParameterKey": "Ec2AmiId",
+    "ParameterValue": "ami-PLACEHOLDER"
+  },
+  {
+    "ParameterKey": "Ec2InstanceType",
+    "ParameterValue": "t3.micro"
+  },
+  {
+    "ParameterKey": "RdsInstanceClass",
+    "ParameterValue": "db.t4g.micro"
+  },
+  {
+    "ParameterKey": "RdsMasterUsername",
+    "ParameterValue": "admin"
+  },
+  {
+    "ParameterKey": "RdsMasterPassword",
+    "ParameterValue": "PLACEHOLDER-NOT-A-REAL-SECRET"
+  }
+]

@@ -1,0 +1,19 @@
+config:
+  aws:region: eu-west-2
+  atlas-iac-dev-local:ec2AmiId: ami-PLACEHOLDER
+  atlas-iac-dev-local:ec2InstanceType: t3.micro
+  atlas-iac-dev-local:ec2KeyName: ""
+  atlas-iac-dev-local:environment: Dev
+  atlas-iac-dev-local:owner: Atlas
+  atlas-iac-dev-local:project: Atlas
+  atlas-iac-dev-local:rdsEngine: postgres
+  atlas-iac-dev-local:rdsEngineVersion: "15.5"
+  atlas-iac-dev-local:rdsInstanceClass: db.t3.micro
+  atlas-iac-dev-local:rdsUsername: atlasadmin
+  atlas-iac-dev-local:region: eu-west-2
+  atlas-iac-dev-local:sourceFile: default-demo-cloud-data.json
+  atlas-iac-dev-local:stage: Local
+  atlas-iac-dev-local:vpcCidr: 10.20.0.0/16
+  atlas-iac-dev-local:rdsMasterPassword:
+    secure: v1:yACGMGRUkPEZMXdw:H4u1XHMzaO54CMP4ZvEngm8nOnCHw2qZTu5i
+encryptionsalt: v1:w3sFtcvDO2Y=:v1:7miYlR3PBJdopqF4:J0KxO3wVv5jUpNCvC/KtzWm9IDEdkg==

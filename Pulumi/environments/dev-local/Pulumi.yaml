@@ -1,0 +1,5 @@
+name: atlas-iac-dev-local
+runtime:
+  name: nodejs
+main: index.ts
+description: Generated Atlas Pulumi TypeScript IaC for default demo cloud data.
